@@ -1,0 +1,6 @@
+{
+  "name": "Pretty AI",
+  "description": "Pretty AI — a Gemini-inspired Android assistant with chat, clear female voice mode, and immediate photo editing, designed and owned by Venkat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
